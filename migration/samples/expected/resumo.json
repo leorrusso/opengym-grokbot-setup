@@ -1,0 +1,263 @@
+{
+  "generated_at": "2026-12-10T18:12:38.115Z",
+  "timezone": "UTC",
+  "source": {
+    "exported_at": "2026-01-10T12:00:00",
+    "exercicios": 12,
+    "treinos": 3,
+    "series": 54,
+    "peso_corporal": 2,
+    "primeira_sessao": "2026-01-05",
+    "ultima_sessao": "2026-01-09",
+    "volume_kg": 19050
+  },
+  "by_month": {
+    "2026-01": {
+      "sessoes": 3,
+      "series": 54,
+      "volume_kg": 19050,
+      "pesagens": 2
+    }
+  },
+  "mapping": [
+    {
+      "source_id": 1,
+      "source_name": "Chest Press",
+      "export_name": "Lever Chest Press",
+      "exercise_id": "0577",
+      "strategy": "catalogue"
+    },
+    {
+      "source_id": 2,
+      "source_name": "Remada (máquina ou cabo)",
+      "export_name": "Remada (máquina ou cabo)",
+      "exercise_id": null,
+      "strategy": "custom"
+    },
+    {
+      "source_id": 3,
+      "source_name": "Shoulder Press",
+      "export_name": "Lever Seated Shoulder Press",
+      "exercise_id": "1454",
+      "strategy": "catalogue"
+    },
+    {
+      "source_id": 4,
+      "source_name": "Lat Pull Down",
+      "export_name": "Lat Pull Down",
+      "exercise_id": "2330",
+      "strategy": "catalogue"
+    },
+    {
+      "source_id": 5,
+      "source_name": "Tríceps (rope ou máquina)",
+      "export_name": "Cable Pushdown (with rope attachment)",
+      "exercise_id": "0200",
+      "strategy": "catalogue"
+    },
+    {
+      "source_id": 6,
+      "source_name": "Bíceps (rope ou máquina)",
+      "export_name": "Cable Curl",
+      "exercise_id": "0868",
+      "strategy": "catalogue"
+    },
+    {
+      "source_id": 7,
+      "source_name": "Leg Press 45°",
+      "export_name": "Sled 45° Leg Press",
+      "exercise_id": "0739",
+      "strategy": "catalogue"
+    },
+    {
+      "source_id": 8,
+      "source_name": "Cadeira Flexora",
+      "export_name": "Lever Seated Leg Curl",
+      "exercise_id": "0599",
+      "strategy": "catalogue"
+    },
+    {
+      "source_id": 9,
+      "source_name": "Cadeira Extensora",
+      "export_name": "Lever Leg Extension",
+      "exercise_id": "0585",
+      "strategy": "catalogue"
+    },
+    {
+      "source_id": 10,
+      "source_name": "Cadeira Abdutora",
+      "export_name": "Lever Seated Hip Abduction",
+      "exercise_id": "0597",
+      "strategy": "catalogue"
+    },
+    {
+      "source_id": 11,
+      "source_name": "Cadeira Adutora",
+      "export_name": "Lever Seated Hip Adduction",
+      "exercise_id": "0598",
+      "strategy": "catalogue"
+    },
+    {
+      "source_id": 12,
+      "source_name": "Panturrilha",
+      "export_name": "Panturrilha",
+      "exercise_id": null,
+      "strategy": "custom"
+    }
+  ],
+  "custom_or_unmatched": [
+    "Panturrilha",
+    "Remada (máquina ou cabo)"
+  ],
+  "catalogue_matched": [
+    "Cable Curl",
+    "Cable Pushdown (with rope attachment)",
+    "Lat Pull Down",
+    "Lever Chest Press",
+    "Lever Leg Extension",
+    "Lever Seated Hip Abduction",
+    "Lever Seated Hip Adduction",
+    "Lever Seated Leg Curl",
+    "Lever Seated Shoulder Press",
+    "Sled 45° Leg Press"
+  ],
+  "sessions_without_clock": [],
+  "prs": [
+    {
+      "source": "Bíceps (rope ou máquina)",
+      "export_name": "Cable Curl",
+      "exercise_id": "0868",
+      "max_kg": 20,
+      "reps_at_max": 11,
+      "sets": 6
+    },
+    {
+      "source": "Cadeira Abdutora",
+      "export_name": "Lever Seated Hip Abduction",
+      "exercise_id": "0597",
+      "max_kg": 42.5,
+      "reps_at_max": 11,
+      "sets": 3
+    },
+    {
+      "source": "Cadeira Adutora",
+      "export_name": "Lever Seated Hip Adduction",
+      "exercise_id": "0598",
+      "max_kg": 37.5,
+      "reps_at_max": 11,
+      "sets": 3
+    },
+    {
+      "source": "Cadeira Extensora",
+      "export_name": "Lever Leg Extension",
+      "exercise_id": "0585",
+      "max_kg": 37.5,
+      "reps_at_max": 11,
+      "sets": 3
+    },
+    {
+      "source": "Cadeira Flexora",
+      "export_name": "Lever Seated Leg Curl",
+      "exercise_id": "0599",
+      "max_kg": 32.5,
+      "reps_at_max": 11,
+      "sets": 3
+    },
+    {
+      "source": "Chest Press",
+      "export_name": "Lever Chest Press",
+      "exercise_id": "0577",
+      "max_kg": 35,
+      "reps_at_max": 11,
+      "sets": 6
+    },
+    {
+      "source": "Lat Pull Down",
+      "export_name": "Lat Pull Down",
+      "exercise_id": "2330",
+      "max_kg": 40,
+      "reps_at_max": 11,
+      "sets": 6
+    },
+    {
+      "source": "Leg Press 45°",
+      "export_name": "Sled 45° Leg Press",
+      "exercise_id": "0739",
+      "max_kg": 82.5,
+      "reps_at_max": 11,
+      "sets": 3
+    },
+    {
+      "source": "Panturrilha",
+      "export_name": "Panturrilha",
+      "exercise_id": null,
+      "max_kg": 42.5,
+      "reps_at_max": 11,
+      "sets": 3
+    },
+    {
+      "source": "Remada (máquina ou cabo)",
+      "export_name": "Remada (máquina ou cabo)",
+      "exercise_id": null,
+      "max_kg": 45,
+      "reps_at_max": 11,
+      "sets": 6
+    },
+    {
+      "source": "Shoulder Press",
+      "export_name": "Lever Seated Shoulder Press",
+      "exercise_id": "1454",
+      "max_kg": 30,
+      "reps_at_max": 11,
+      "sets": 6
+    },
+    {
+      "source": "Tríceps (rope ou máquina)",
+      "export_name": "Cable Pushdown (with rope attachment)",
+      "exercise_id": "0200",
+      "max_kg": 25,
+      "reps_at_max": 11,
+      "sets": 6
+    }
+  ],
+  "files": {
+    "workouts_opengym": "workouts-opengym.csv",
+    "workouts_generic": "workouts-generic.csv",
+    "body_opengym": "peso-opengym.csv",
+    "body_strong": "peso-strong-measurements.csv",
+    "plan": "opengym-plan-upper-lower.json"
+  },
+  "plan": {
+    "name": "Upper / Lower",
+    "routines": [
+      {
+        "id": "r-upper",
+        "name": "Upper Body (Machines)",
+        "exercises": 6,
+        "prog": "double"
+      },
+      {
+        "id": "r-lower",
+        "name": "Lower Body (Machines)",
+        "exercises": 6,
+        "prog": "double"
+      }
+    ],
+    "customEx": [
+      "Panturrilha",
+      "Remada (máquina ou cabo)"
+    ],
+    "dropped": []
+  },
+  "import_notes": {
+    "recommended": "1) Settings > Data & backup > Import from another app: workouts-opengym.csv, then peso-opengym.csv. 2) Plan > Import a plan file: opengym-plan-upper-lower.json. Do not enable a weekly schedule (the file has no weekdays).",
+    "body_formats_that_work": [
+      "openGym body-weight CSV: date,weight_kg (generated by this script)",
+      "Simple CSV with columns date + weight / weight kg / weight lbs",
+      "Strong measurements CSV: Date,Measurement Type,Value,Unit (also generated by this script)",
+      "Apple Health export.xml (HKQuantityTypeIdentifierBodyMass)"
+    ],
+    "idempotency": "mergeImport skips any workout whose date already exists in the profile (the whole day, not the name). Weigh-ins without a time: a day that already has a weight is skipped.",
+    "backup_json": "Import backup replaces the whole profile. Do not hand-craft a backup for the first load; prefer the CSVs on a new profile, then export a backup from the app."
+  }
+}

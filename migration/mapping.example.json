@@ -1,0 +1,162 @@
+{
+  "timezone": "UTC",
+  "weight_unit": "kg",
+  "exercises": [
+    {
+      "source_id": 1,
+      "source_name": "Chest Press",
+      "export_name": "Lever Chest Press",
+      "exercise_id": "0577",
+      "catalogue_name": "lever chest press",
+      "equipment": "leverage machine",
+      "strategy": "catalogue",
+      "body_part": "chest"
+    },
+    {
+      "source_id": 2,
+      "source_name": "Remada (máquina ou cabo)",
+      "export_name": "Remada (máquina ou cabo)",
+      "exercise_id": null,
+      "catalogue_name": null,
+      "equipment": "custom",
+      "strategy": "custom",
+      "body_part": "back",
+      "custom_id": "im-custom-remada",
+      "custom": {
+        "bp": "back",
+        "desc": "Machine or cable - the source catalogue does not say which.",
+        "tg": "upper-back",
+        "primaries": [
+          "upper-back"
+        ],
+        "secondaries": [
+          "biceps"
+        ],
+        "muscleGroups": [
+          "upper-back",
+          "biceps"
+        ]
+      }
+    },
+    {
+      "source_id": 3,
+      "source_name": "Shoulder Press",
+      "export_name": "Lever Seated Shoulder Press",
+      "exercise_id": "1454",
+      "catalogue_name": "lever seated shoulder press",
+      "equipment": "leverage machine",
+      "strategy": "catalogue",
+      "body_part": "shoulders"
+    },
+    {
+      "source_id": 4,
+      "source_name": "Lat Pull Down",
+      "export_name": "Lat Pull Down",
+      "exercise_id": "2330",
+      "catalogue_name": "cable lat pulldown full range of motion",
+      "equipment": "cable",
+      "strategy": "catalogue",
+      "body_part": "back"
+    },
+    {
+      "source_id": 5,
+      "source_name": "Tríceps (rope ou máquina)",
+      "export_name": "Cable Pushdown (with rope attachment)",
+      "exercise_id": "0200",
+      "catalogue_name": "cable pushdown (with rope attachment)",
+      "equipment": "cable",
+      "strategy": "catalogue",
+      "body_part": "upper arms"
+    },
+    {
+      "source_id": 6,
+      "source_name": "Bíceps (rope ou máquina)",
+      "export_name": "Cable Curl",
+      "exercise_id": "0868",
+      "catalogue_name": "cable curl",
+      "equipment": "cable",
+      "strategy": "catalogue",
+      "body_part": "upper arms"
+    },
+    {
+      "source_id": 7,
+      "source_name": "Leg Press 45°",
+      "export_name": "Sled 45° Leg Press",
+      "exercise_id": "0739",
+      "catalogue_name": "sled 45° leg press",
+      "equipment": "sled machine",
+      "strategy": "catalogue",
+      "body_part": "upper legs"
+    },
+    {
+      "source_id": 8,
+      "source_name": "Cadeira Flexora",
+      "export_name": "Lever Seated Leg Curl",
+      "exercise_id": "0599",
+      "catalogue_name": "lever seated leg curl",
+      "equipment": "leverage machine",
+      "strategy": "catalogue",
+      "body_part": "upper legs"
+    },
+    {
+      "source_id": 9,
+      "source_name": "Cadeira Extensora",
+      "export_name": "Lever Leg Extension",
+      "exercise_id": "0585",
+      "catalogue_name": "lever leg extension",
+      "equipment": "leverage machine",
+      "strategy": "catalogue",
+      "body_part": "upper legs"
+    },
+    {
+      "source_id": 10,
+      "source_name": "Cadeira Abdutora",
+      "export_name": "Lever Seated Hip Abduction",
+      "exercise_id": "0597",
+      "catalogue_name": "lever seated hip abduction",
+      "equipment": "leverage machine",
+      "strategy": "catalogue",
+      "body_part": "upper legs"
+    },
+    {
+      "source_id": 11,
+      "source_name": "Cadeira Adutora",
+      "export_name": "Lever Seated Hip Adduction",
+      "exercise_id": "0598",
+      "catalogue_name": "lever seated hip adduction",
+      "equipment": "leverage machine",
+      "strategy": "catalogue",
+      "body_part": "upper legs"
+    },
+    {
+      "source_id": 12,
+      "source_name": "Panturrilha",
+      "export_name": "Panturrilha",
+      "exercise_id": null,
+      "catalogue_name": null,
+      "equipment": "custom",
+      "strategy": "custom",
+      "body_part": "lower legs",
+      "custom_id": "im-custom-panturrilha",
+      "custom": {
+        "bp": "lower legs",
+        "desc": "Standing or seated - the source catalogue does not say which.",
+        "tg": "calves",
+        "primaries": [
+          "calves"
+        ]
+      }
+    }
+  ],
+  "status": "example",
+  "decisions": {
+    "routines": "Recreate routines through a plan file (Plan > Import a plan file).",
+    "ambiguous_equipment": "Keep as custom exercise rather than guess the equipment."
+  },
+  "notes": "Example mapping from a legacy workout database to the openGym exercise catalogue. Catalogue ids were checked against openGym's exercise library. A source exercise with no clear catalogue match becomes a custom exercise (custom_id).",
+  "plan": {
+    "name": "Upper / Lower",
+    "upper_name": "Upper Body (Machines)",
+    "lower_name": "Lower Body (Machines)"
+  }
+}

@@ -1,0 +1,10 @@
+.env
+*.env
+!.env.example
+out/
+*.csv
+!migration/samples/**/*.csv
+*.pem
+id_*
+*.key
+node_modules/

@@ -1,0 +1,157 @@
+{
+  "opengym_plan": 1,
+  "exported": "2026-01-10",
+  "name": "Upper / Lower",
+  "unit": "kg",
+  "week": {},
+  "routines": [
+    {
+      "id": "r-upper",
+      "name": "Upper Body (Machines)",
+      "prog": "double",
+      "ex": [
+        {
+          "id": "0577",
+          "sets": 4,
+          "repsMin": 8,
+          "reps": 12,
+          "weight": 35,
+          "restSec": 90
+        },
+        {
+          "id": "im-custom-remada",
+          "sets": 4,
+          "repsMin": 8,
+          "reps": 12,
+          "weight": 45,
+          "restSec": 90
+        },
+        {
+          "id": "1454",
+          "sets": 3,
+          "repsMin": 8,
+          "reps": 12,
+          "weight": 30,
+          "restSec": 83,
+          "note": "Rest 75-90s."
+        },
+        {
+          "id": "2330",
+          "sets": 3,
+          "repsMin": 10,
+          "reps": 12,
+          "weight": 40,
+          "restSec": 75
+        },
+        {
+          "id": "0200",
+          "sets": 3,
+          "repsMin": 10,
+          "reps": 12,
+          "weight": 25,
+          "restSec": 60,
+          "note": "Optional."
+        },
+        {
+          "id": "0868",
+          "sets": 3,
+          "repsMin": 10,
+          "reps": 12,
+          "weight": 20,
+          "restSec": 60,
+          "note": "Optional."
+        }
+      ]
+    },
+    {
+      "id": "r-lower",
+      "name": "Lower Body (Machines)",
+      "prog": "double",
+      "ex": [
+        {
+          "id": "0739",
+          "sets": 4,
+          "repsMin": 10,
+          "reps": 12,
+          "weight": 82.5,
+          "restSec": 105,
+          "note": "Rest 90-120s."
+        },
+        {
+          "id": "0599",
+          "sets": 3,
+          "repsMin": 10,
+          "reps": 12,
+          "weight": 32.5,
+          "restSec": 75
+        },
+        {
+          "id": "0585",
+          "sets": 3,
+          "repsMin": 12,
+          "reps": 15,
+          "weight": 37.5,
+          "restSec": 68,
+          "note": "Rest 60-75s."
+        },
+        {
+          "id": "0597",
+          "sets": 3,
+          "repsMin": 12,
+          "reps": 15,
+          "weight": 42.5,
+          "restSec": 60
+        },
+        {
+          "id": "0598",
+          "sets": 3,
+          "repsMin": 12,
+          "reps": 15,
+          "weight": 37.5,
+          "restSec": 60,
+          "note": "Optional."
+        },
+        {
+          "id": "im-custom-panturrilha",
+          "sets": 4,
+          "repsMin": 12,
+          "reps": 15,
+          "weight": 42.5,
+          "restSec": 53,
+          "note": "Rest 45-60s."
+        }
+      ]
+    }
+  ],
+  "customEx": [
+    {
+      "id": "im-custom-panturrilha",
+      "n": "Panturrilha",
+      "bp": "lower legs",
+      "eq": "custom",
+      "desc": "Standing or seated - the source catalogue does not say which.",
+      "tg": "calves",
+      "primaries": [
+        "calves"
+      ]
+    },
+    {
+      "id": "im-custom-remada",
+      "n": "Remada (máquina ou cabo)",
+      "bp": "back",
+      "eq": "custom",
+      "desc": "Machine or cable - the source catalogue does not say which.",
+      "tg": "upper-back",
+      "primaries": [
+        "upper-back"
+      ],
+      "secondaries": [
+        "biceps"
+      ],
+      "muscleGroups": [
+        "upper-back",
+        "biceps"
+      ]
+    }
+  ]
+}

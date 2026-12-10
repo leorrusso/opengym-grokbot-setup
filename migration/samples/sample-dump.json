@@ -1,0 +1,670 @@
+{
+  "exported_at": "2026-01-10T12:00:00",
+  "timezone": "UTC",
+  "exercicios": [
+    {
+      "id": 1,
+      "nome": "Chest Press",
+      "grupo_muscular": "Peito",
+      "treino": "Upper",
+      "ordem": 1,
+      "series_alvo": "4",
+      "reps_alvo": "8-12",
+      "descanso": "90s",
+      "opcional": false,
+      "observacao": ""
+    },
+    {
+      "id": 2,
+      "nome": "Remada (máquina ou cabo)",
+      "grupo_muscular": "Costas",
+      "treino": "Upper",
+      "ordem": 2,
+      "series_alvo": "4",
+      "reps_alvo": "8-12",
+      "descanso": "90s",
+      "opcional": false,
+      "observacao": ""
+    },
+    {
+      "id": 3,
+      "nome": "Shoulder Press",
+      "grupo_muscular": "Ombros",
+      "treino": "Upper",
+      "ordem": 3,
+      "series_alvo": "3",
+      "reps_alvo": "8-12",
+      "descanso": "75-90s",
+      "opcional": false,
+      "observacao": ""
+    },
+    {
+      "id": 4,
+      "nome": "Lat Pull Down",
+      "grupo_muscular": "Costas",
+      "treino": "Upper",
+      "ordem": 4,
+      "series_alvo": "3",
+      "reps_alvo": "10-12",
+      "descanso": "75s",
+      "opcional": false,
+      "observacao": ""
+    },
+    {
+      "id": 5,
+      "nome": "Tríceps (rope ou máquina)",
+      "grupo_muscular": "Tríceps",
+      "treino": "Upper",
+      "ordem": 5,
+      "series_alvo": "3",
+      "reps_alvo": "10-12",
+      "descanso": "60s",
+      "opcional": true,
+      "observacao": ""
+    },
+    {
+      "id": 6,
+      "nome": "Bíceps (rope ou máquina)",
+      "grupo_muscular": "Bíceps",
+      "treino": "Upper",
+      "ordem": 6,
+      "series_alvo": "3",
+      "reps_alvo": "10-12",
+      "descanso": "60s",
+      "opcional": true,
+      "observacao": ""
+    },
+    {
+      "id": 7,
+      "nome": "Leg Press 45°",
+      "grupo_muscular": "Quadríceps e glúteos",
+      "treino": "Lower",
+      "ordem": 1,
+      "series_alvo": "4",
+      "reps_alvo": "10-12",
+      "descanso": "90-120s",
+      "opcional": false,
+      "observacao": ""
+    },
+    {
+      "id": 8,
+      "nome": "Cadeira Flexora",
+      "grupo_muscular": "Posteriores de coxa",
+      "treino": "Lower",
+      "ordem": 2,
+      "series_alvo": "3",
+      "reps_alvo": "10-12",
+      "descanso": "75s",
+      "opcional": false,
+      "observacao": ""
+    },
+    {
+      "id": 9,
+      "nome": "Cadeira Extensora",
+      "grupo_muscular": "Quadríceps",
+      "treino": "Lower",
+      "ordem": 3,
+      "series_alvo": "3",
+      "reps_alvo": "12-15",
+      "descanso": "60-75s",
+      "opcional": false,
+      "observacao": ""
+    },
+    {
+      "id": 10,
+      "nome": "Cadeira Abdutora",
+      "grupo_muscular": "Glúteos (abdutores)",
+      "treino": "Lower",
+      "ordem": 4,
+      "series_alvo": "3",
+      "reps_alvo": "12-15",
+      "descanso": "60s",
+      "opcional": false,
+      "observacao": ""
+    },
+    {
+      "id": 11,
+      "nome": "Cadeira Adutora",
+      "grupo_muscular": "Adutores",
+      "treino": "Lower",
+      "ordem": 5,
+      "series_alvo": "2-3",
+      "reps_alvo": "12-15",
+      "descanso": "60s",
+      "opcional": true,
+      "observacao": ""
+    },
+    {
+      "id": 12,
+      "nome": "Panturrilha",
+      "grupo_muscular": "Panturrilhas",
+      "treino": "Lower",
+      "ordem": 6,
+      "series_alvo": "4",
+      "reps_alvo": "12-15",
+      "descanso": "45-60s",
+      "opcional": false,
+      "observacao": ""
+    }
+  ],
+  "treinos": [
+    {
+      "id": 1,
+      "data": "2026-01-05",
+      "nome": "Upper Body (Machines)",
+      "observacoes": ""
+    },
+    {
+      "id": 2,
+      "data": "2026-01-07",
+      "nome": "Lower Body (Machines)",
+      "observacoes": ""
+    },
+    {
+      "id": 3,
+      "data": "2026-01-09",
+      "nome": "Upper Body (Machines)",
+      "observacoes": ""
+    }
+  ],
+  "series": [
+    {
+      "id": 1,
+      "treino_id": 1,
+      "exercicio_id": 1,
+      "numero_serie": 1,
+      "peso_kg": 30.0,
+      "repeticoes": 11,
+      "created_at": "2026-01-05T19:11:00.000Z"
+    },
+    {
+      "id": 2,
+      "treino_id": 1,
+      "exercicio_id": 1,
+      "numero_serie": 2,
+      "peso_kg": 30.0,
+      "repeticoes": 10,
+      "created_at": "2026-01-05T19:12:00.000Z"
+    },
+    {
+      "id": 3,
+      "treino_id": 1,
+      "exercicio_id": 1,
+      "numero_serie": 3,
+      "peso_kg": 30.0,
+      "repeticoes": 9,
+      "created_at": "2026-01-05T19:13:00.000Z"
+    },
+    {
+      "id": 4,
+      "treino_id": 1,
+      "exercicio_id": 2,
+      "numero_serie": 1,
+      "peso_kg": 40.0,
+      "repeticoes": 11,
+      "created_at": "2026-01-05T19:14:00.000Z"
+    },
+    {
+      "id": 5,
+      "treino_id": 1,
+      "exercicio_id": 2,
+      "numero_serie": 2,
+      "peso_kg": 40.0,
+      "repeticoes": 10,
+      "created_at": "2026-01-05T19:15:00.000Z"
+    },
+    {
+      "id": 6,
+      "treino_id": 1,
+      "exercicio_id": 2,
+      "numero_serie": 3,
+      "peso_kg": 40.0,
+      "repeticoes": 9,
+      "created_at": "2026-01-05T19:16:00.000Z"
+    },
+    {
+      "id": 7,
+      "treino_id": 1,
+      "exercicio_id": 3,
+      "numero_serie": 1,
+      "peso_kg": 25.0,
+      "repeticoes": 11,
+      "created_at": "2026-01-05T19:17:00.000Z"
+    },
+    {
+      "id": 8,
+      "treino_id": 1,
+      "exercicio_id": 3,
+      "numero_serie": 2,
+      "peso_kg": 25.0,
+      "repeticoes": 10,
+      "created_at": "2026-01-05T19:18:00.000Z"
+    },
+    {
+      "id": 9,
+      "treino_id": 1,
+      "exercicio_id": 3,
+      "numero_serie": 3,
+      "peso_kg": 25.0,
+      "repeticoes": 9,
+      "created_at": "2026-01-05T19:19:00.000Z"
+    },
+    {
+      "id": 10,
+      "treino_id": 1,
+      "exercicio_id": 4,
+      "numero_serie": 1,
+      "peso_kg": 35.0,
+      "repeticoes": 11,
+      "created_at": "2026-01-05T19:20:00.000Z"
+    },
+    {
+      "id": 11,
+      "treino_id": 1,
+      "exercicio_id": 4,
+      "numero_serie": 2,
+      "peso_kg": 35.0,
+      "repeticoes": 10,
+      "created_at": "2026-01-05T19:21:00.000Z"
+    },
+    {
+      "id": 12,
+      "treino_id": 1,
+      "exercicio_id": 4,
+      "numero_serie": 3,
+      "peso_kg": 35.0,
+      "repeticoes": 9,
+      "created_at": "2026-01-05T19:22:00.000Z"
+    },
+    {
+      "id": 13,
+      "treino_id": 1,
+      "exercicio_id": 5,
+      "numero_serie": 1,
+      "peso_kg": 20.0,
+      "repeticoes": 11,
+      "created_at": "2026-01-05T19:23:00.000Z"
+    },
+    {
+      "id": 14,
+      "treino_id": 1,
+      "exercicio_id": 5,
+      "numero_serie": 2,
+      "peso_kg": 20.0,
+      "repeticoes": 10,
+      "created_at": "2026-01-05T19:24:00.000Z"
+    },
+    {
+      "id": 15,
+      "treino_id": 1,
+      "exercicio_id": 5,
+      "numero_serie": 3,
+      "peso_kg": 20.0,
+      "repeticoes": 9,
+      "created_at": "2026-01-05T19:25:00.000Z"
+    },
+    {
+      "id": 16,
+      "treino_id": 1,
+      "exercicio_id": 6,
+      "numero_serie": 1,
+      "peso_kg": 15.0,
+      "repeticoes": 11,
+      "created_at": "2026-01-05T19:26:00.000Z"
+    },
+    {
+      "id": 17,
+      "treino_id": 1,
+      "exercicio_id": 6,
+      "numero_serie": 2,
+      "peso_kg": 15.0,
+      "repeticoes": 10,
+      "created_at": "2026-01-05T19:27:00.000Z"
+    },
+    {
+      "id": 18,
+      "treino_id": 1,
+      "exercicio_id": 6,
+      "numero_serie": 3,
+      "peso_kg": 15.0,
+      "repeticoes": 9,
+      "created_at": "2026-01-05T19:28:00.000Z"
+    },
+    {
+      "id": 19,
+      "treino_id": 2,
+      "exercicio_id": 7,
+      "numero_serie": 1,
+      "peso_kg": 82.5,
+      "repeticoes": 11,
+      "created_at": "2026-01-07T19:29:00.000Z"
+    },
+    {
+      "id": 20,
+      "treino_id": 2,
+      "exercicio_id": 7,
+      "numero_serie": 2,
+      "peso_kg": 82.5,
+      "repeticoes": 10,
+      "created_at": "2026-01-07T19:30:00.000Z"
+    },
+    {
+      "id": 21,
+      "treino_id": 2,
+      "exercicio_id": 7,
+      "numero_serie": 3,
+      "peso_kg": 82.5,
+      "repeticoes": 9,
+      "created_at": "2026-01-07T19:31:00.000Z"
+    },
+    {
+      "id": 22,
+      "treino_id": 2,
+      "exercicio_id": 8,
+      "numero_serie": 1,
+      "peso_kg": 32.5,
+      "repeticoes": 11,
+      "created_at": "2026-01-07T19:32:00.000Z"
+    },
+    {
+      "id": 23,
+      "treino_id": 2,
+      "exercicio_id": 8,
+      "numero_serie": 2,
+      "peso_kg": 32.5,
+      "repeticoes": 10,
+      "created_at": "2026-01-07T19:33:00.000Z"
+    },
+    {
+      "id": 24,
+      "treino_id": 2,
+      "exercicio_id": 8,
+      "numero_serie": 3,
+      "peso_kg": 32.5,
+      "repeticoes": 9,
+      "created_at": "2026-01-07T19:34:00.000Z"
+    },
+    {
+      "id": 25,
+      "treino_id": 2,
+      "exercicio_id": 9,
+      "numero_serie": 1,
+      "peso_kg": 37.5,
+      "repeticoes": 11,
+      "created_at": "2026-01-07T19:35:00.000Z"
+    },
+    {
+      "id": 26,
+      "treino_id": 2,
+      "exercicio_id": 9,
+      "numero_serie": 2,
+      "peso_kg": 37.5,
+      "repeticoes": 10,
+      "created_at": "2026-01-07T19:36:00.000Z"
+    },
+    {
+      "id": 27,
+      "treino_id": 2,
+      "exercicio_id": 9,
+      "numero_serie": 3,
+      "peso_kg": 37.5,
+      "repeticoes": 9,
+      "created_at": "2026-01-07T19:37:00.000Z"
+    },
+    {
+      "id": 28,
+      "treino_id": 2,
+      "exercicio_id": 10,
+      "numero_serie": 1,
+      "peso_kg": 42.5,
+      "repeticoes": 11,
+      "created_at": "2026-01-07T19:38:00.000Z"
+    },
+    {
+      "id": 29,
+      "treino_id": 2,
+      "exercicio_id": 10,
+      "numero_serie": 2,
+      "peso_kg": 42.5,
+      "repeticoes": 10,
+      "created_at": "2026-01-07T19:39:00.000Z"
+    },
+    {
+      "id": 30,
+      "treino_id": 2,
+      "exercicio_id": 10,
+      "numero_serie": 3,
+      "peso_kg": 42.5,
+      "repeticoes": 9,
+      "created_at": "2026-01-07T19:40:00.000Z"
+    },
+    {
+      "id": 31,
+      "treino_id": 2,
+      "exercicio_id": 11,
+      "numero_serie": 1,
+      "peso_kg": 37.5,
+      "repeticoes": 11,
+      "created_at": "2026-01-07T19:41:00.000Z"
+    },
+    {
+      "id": 32,
+      "treino_id": 2,
+      "exercicio_id": 11,
+      "numero_serie": 2,
+      "peso_kg": 37.5,
+      "repeticoes": 10,
+      "created_at": "2026-01-07T19:42:00.000Z"
+    },
+    {
+      "id": 33,
+      "treino_id": 2,
+      "exercicio_id": 11,
+      "numero_serie": 3,
+      "peso_kg": 37.5,
+      "repeticoes": 9,
+      "created_at": "2026-01-07T19:43:00.000Z"
+    },
+    {
+      "id": 34,
+      "treino_id": 2,
+      "exercicio_id": 12,
+      "numero_serie": 1,
+      "peso_kg": 42.5,
+      "repeticoes": 11,
+      "created_at": "2026-01-07T19:44:00.000Z"
+    },
+    {
+      "id": 35,
+      "treino_id": 2,
+      "exercicio_id": 12,
+      "numero_serie": 2,
+      "peso_kg": 42.5,
+      "repeticoes": 10,
+      "created_at": "2026-01-07T19:45:00.000Z"
+    },
+    {
+      "id": 36,
+      "treino_id": 2,
+      "exercicio_id": 12,
+      "numero_serie": 3,
+      "peso_kg": 42.5,
+      "repeticoes": 9,
+      "created_at": "2026-01-07T19:46:00.000Z"
+    },
+    {
+      "id": 37,
+      "treino_id": 3,
+      "exercicio_id": 1,
+      "numero_serie": 1,
+      "peso_kg": 35.0,
+      "repeticoes": 11,
+      "created_at": "2026-01-09T19:47:00.000Z"
+    },
+    {
+      "id": 38,
+      "treino_id": 3,
+      "exercicio_id": 1,
+      "numero_serie": 2,
+      "peso_kg": 35.0,
+      "repeticoes": 10,
+      "created_at": "2026-01-09T19:48:00.000Z"
+    },
+    {
+      "id": 39,
+      "treino_id": 3,
+      "exercicio_id": 1,
+      "numero_serie": 3,
+      "peso_kg": 35.0,
+      "repeticoes": 9,
+      "created_at": "2026-01-09T19:49:00.000Z"
+    },
+    {
+      "id": 40,
+      "treino_id": 3,
+      "exercicio_id": 2,
+      "numero_serie": 1,
+      "peso_kg": 45.0,
+      "repeticoes": 11,
+      "created_at": "2026-01-09T19:10:00.000Z"
+    },
+    {
+      "id": 41,
+      "treino_id": 3,
+      "exercicio_id": 2,
+      "numero_serie": 2,
+      "peso_kg": 45.0,
+      "repeticoes": 10,
+      "created_at": "2026-01-09T19:11:00.000Z"
+    },
+    {
+      "id": 42,
+      "treino_id": 3,
+      "exercicio_id": 2,
+      "numero_serie": 3,
+      "peso_kg": 45.0,
+      "repeticoes": 9,
+      "created_at": "2026-01-09T19:12:00.000Z"
+    },
+    {
+      "id": 43,
+      "treino_id": 3,
+      "exercicio_id": 3,
+      "numero_serie": 1,
+      "peso_kg": 30.0,
+      "repeticoes": 11,
+      "created_at": "2026-01-09T19:13:00.000Z"
+    },
+    {
+      "id": 44,
+      "treino_id": 3,
+      "exercicio_id": 3,
+      "numero_serie": 2,
+      "peso_kg": 30.0,
+      "repeticoes": 10,
+      "created_at": "2026-01-09T19:14:00.000Z"
+    },
+    {
+      "id": 45,
+      "treino_id": 3,
+      "exercicio_id": 3,
+      "numero_serie": 3,
+      "peso_kg": 30.0,
+      "repeticoes": 9,
+      "created_at": "2026-01-09T19:15:00.000Z"
+    },
+    {
+      "id": 46,
+      "treino_id": 3,
+      "exercicio_id": 4,
+      "numero_serie": 1,
+      "peso_kg": 40.0,
+      "repeticoes": 11,
+      "created_at": "2026-01-09T19:16:00.000Z"
+    },
+    {
+      "id": 47,
+      "treino_id": 3,
+      "exercicio_id": 4,
+      "numero_serie": 2,
+      "peso_kg": 40.0,
+      "repeticoes": 10,
+      "created_at": "2026-01-09T19:17:00.000Z"
+    },
+    {
+      "id": 48,
+      "treino_id": 3,
+      "exercicio_id": 4,
+      "numero_serie": 3,
+      "peso_kg": 40.0,
+      "repeticoes": 9,
+      "created_at": "2026-01-09T19:18:00.000Z"
+    },
+    {
+      "id": 49,
+      "treino_id": 3,
+      "exercicio_id": 5,
+      "numero_serie": 1,
+      "peso_kg": 25.0,
+      "repeticoes": 11,
+      "created_at": "2026-01-09T19:19:00.000Z"
+    },
+    {
+      "id": 50,
+      "treino_id": 3,
+      "exercicio_id": 5,
+      "numero_serie": 2,
+      "peso_kg": 25.0,
+      "repeticoes": 10,
+      "created_at": "2026-01-09T19:20:00.000Z"
+    },
+    {
+      "id": 51,
+      "treino_id": 3,
+      "exercicio_id": 5,
+      "numero_serie": 3,
+      "peso_kg": 25.0,
+      "repeticoes": 9,
+      "created_at": "2026-01-09T19:21:00.000Z"
+    },
+    {
+      "id": 52,
+      "treino_id": 3,
+      "exercicio_id": 6,
+      "numero_serie": 1,
+      "peso_kg": 20.0,
+      "repeticoes": 11,
+      "created_at": "2026-01-09T19:22:00.000Z"
+    },
+    {
+      "id": 53,
+      "treino_id": 3,
+      "exercicio_id": 6,
+      "numero_serie": 2,
+      "peso_kg": 20.0,
+      "repeticoes": 10,
+      "created_at": "2026-01-09T19:23:00.000Z"
+    },
+    {
+      "id": 54,
+      "treino_id": 3,
+      "exercicio_id": 6,
+      "numero_serie": 3,
+      "peso_kg": 20.0,
+      "repeticoes": 9,
+      "created_at": "2026-01-09T19:24:00.000Z"
+    }
+  ],
+  "peso_corporal": [
+    {
+      "id": 1,
+      "data": "2026-01-05",
+      "peso_kg": 70.0
+    },
+    {
+      "id": 2,
+      "data": "2026-01-09",
+      "peso_kg": 70.4
+    }
+  ]
+}
